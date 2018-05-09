@@ -1,3 +1,3 @@
 ## Todo
-- [ ] 多proxy
+- [x] 多proxy
 - [ ] 分类css
