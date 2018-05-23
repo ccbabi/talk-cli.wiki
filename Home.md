@@ -4,3 +4,5 @@
 - [x] 打包性能监测
 - [x] px2rem
 - [ ] 生成version.json
+- [ ] 询问初始化
+- [ ] 优化publicPath
