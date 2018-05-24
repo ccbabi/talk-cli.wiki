@@ -5,4 +5,5 @@
 - [x] px2rem
 - [ ] 生成version.json
 - [ ] 询问初始化
-- [ ] 优化publicPath
+- [ ] publicPath配置调整
+- [ ] output可配置
