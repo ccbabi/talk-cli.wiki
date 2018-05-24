@@ -8,4 +8,5 @@
 - [ ] publicPath配置调整
 - [ ] output可配置
 - [ ] 更新提示
-- [ ] html字体调整：模块 ？自动配置 ?
+- [ ] 内置flexible
+- [ ] px2viewport
