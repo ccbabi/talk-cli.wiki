@@ -8,6 +8,6 @@
 - [ ] publicPath配置调整
 - [ ] output可配置
 - [ ] 更新提示
-- [ ] 内置flexible
+- [ ] 内置flexible(内联到页面)
 - [ ] px2viewport
 - [ ] webpack-plugin-eruda
