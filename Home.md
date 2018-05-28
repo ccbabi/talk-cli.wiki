@@ -11,3 +11,4 @@
 - [ ] 内置flexible(内联到页面)
 - [ ] px2viewport
 - [ ] webpack-plugin-eruda
+- [ ] build 添加参数debug参数
