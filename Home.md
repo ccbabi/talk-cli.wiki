@@ -3,7 +3,7 @@
 - [x] 抽取基础css
 - [x] 打包性能监测
 - [x] px2rem
-- [ ] 生成version.json
+- [x] 生成version.json
 - [ ] 询问初始化
 - [x] publicPath配置调整
 - [x] dist目录可配置
@@ -12,3 +12,4 @@
 - [ ] px2viewport
 - [ ] webpack-plugin-eruda
 - [ ] build 添加参数debug参数
+- [ ] 升级到webpack4.x，插件可能要更新
