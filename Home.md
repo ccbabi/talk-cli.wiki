@@ -7,7 +7,7 @@
 - [ ] 询问初始化
 - [x] publicPath配置调整
 - [x] dist目录可配置
-- [ ] 更新提示
+- [ ] cli新版本提示
 - [ ] 内置flexible(内联到页面)
 - [ ] px2viewport
 - [ ] webpack-plugin-eruda
