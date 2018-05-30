@@ -12,5 +12,5 @@
 - [ ] px2viewport
 - [ ] webpack-plugin-eruda
 - [ ] build 添加参数debug参数
-- [ ] 升级到webpack4.x，插件可能要更新
+- [ ] 升级到webpack4.x，更新插件
 - [ ] reload-html-webpack-plugin 优化，支持https，仅html时更新
