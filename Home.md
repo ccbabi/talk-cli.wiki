@@ -9,9 +9,10 @@
 - [x] dist目录可配置
 - [ ] cli新版本提示
 - [x] 内置flexible(内联到页面)
-- [ ] reset.css, loadding.css
+- [x] reset.css, loadding.css
 - [ ] px2viewport
 - [ ] webpack-plugin-eruda
 - [ ] build 添加参数debug参数
 - [ ] 升级到webpack4.x，更新插件
 - [ ] reload-html-webpack-plugin 优化，支持https，仅html时更新
+- [ ] 内嵌loading
