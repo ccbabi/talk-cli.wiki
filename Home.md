@@ -12,7 +12,7 @@
 - [x] reset.css, loadding.css
 - [ ] px2viewport
 - [ ] webpack-plugin-eruda
-- [ ] build 添加参数debug参数
+- [ ] build 添加参数no-compress选项
 - [ ] 升级到webpack4.x，更新插件
 - [ ] reload-html-webpack-plugin 优化，支持https，仅html时更新
 - [ ] 内嵌loading
