@@ -16,3 +16,4 @@
 - [ ] 升级到webpack4.x，更新插件
 - [ ] reload-html-webpack-plugin 优化，支持https，仅html时更新
 - [ ] 内嵌loading
+- [ ] fix 开发模式下 看不到组件源码
