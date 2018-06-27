@@ -18,4 +18,5 @@
 - [ ] 内嵌loading
 - [ ] fix 开发模式下 看不到组件源码
 - [x] es6-promise ployfill
-- [ ] async
+- [ ] regeneratorRuntime is not defined 可能与vue async有关
+- [ ] 重写html/xxx.html为xxx.html
