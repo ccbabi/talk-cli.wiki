@@ -20,3 +20,4 @@
 - [x] es6-promise ployfill
 - [ ] regeneratorRuntime is not defined 可能与vue async有关
 - [ ] 重写html/xxx.html为xxx.html
+- [ ] 在package.json添加一个cli版本的字段
